@@ -1,5 +1,5 @@
 # Working on a new feature
-1. Take a task from our Board that you want to work on
+1. Take a task from our [Board](https://github.com/users/buggxs/projects/4) that you want to work on
 2. Assing you to the task
 3. Push the task into progress
 4. Implement the feature in your IDE and create a pull request.
