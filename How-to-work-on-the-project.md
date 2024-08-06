@@ -1,4 +1,4 @@
-# Working on a new feature
+# Working on a task
 1. Take a task from our [Board](https://github.com/users/buggxs/projects/4) that you want to work on
 2. Assing you to the task
 3. Push the task into progress
