@@ -6,4 +6,4 @@
 5. Assign your pull request to the issue task from the step 1.
 6. Request a review from one of the other contributors.
 7. If the pull request is approved you can merge it. The assigned issue task should be automatically be done. 
-8. Celebrate your first implemented feature 
+8. Celebrate your first implemented feature :fireworks: :rocket:
